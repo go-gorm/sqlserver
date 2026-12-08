@@ -43,7 +43,7 @@ func (dialector Dialector) Initialize(db *gorm.DB) (err error) {
 	// register callbacks
 	callbacks.RegisterDefaultCallbacks(db, &callbacks.Config{
 		CreateClauses: []string{"INSERT", "VALUES", "ON CONFLICT"},
-		QueryClauses:  []string{"SELECT", "FROM", "WHERE", "GROUP BY", "ORDER BY", "LIMIT", "FOR"},
+		QueryClauses:  []string{"SELECT", "FROM", "WHERE", "GROUP BY", "UNION", "ORDER BY", "LIMIT", "FOR"},
 		UpdateClauses: []string{"UPDATE", "SET", "RETURNING", "FROM", "WHERE"},
 		DeleteClauses: []string{"DELETE", "FROM", "RETURNING", "WHERE"},
 	})
